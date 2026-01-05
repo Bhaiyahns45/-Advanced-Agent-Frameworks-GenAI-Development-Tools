@@ -37,6 +37,7 @@ This repository provides a **comprehensive overview of modern frameworks, SDKs, 
 | **[Codex (OpenAI)](https://openai.com/research/codex)**   | AI agent that converts **natural language into code** for various software development tasks.                 |
 | **[Gemini CLI (Google)](https://ai.google.dev/)**         | Terminal-based AI assistant powered by **Google Gemini models** for coding and task management.               |
 | **[Windsurf](https://windsurf.ai/)**                      | AI-driven IDE that supports **multi-file edits** and **project generation** via natural language prompts.     |
+| **[Google Antigravity](https://antigravity.google)**      | An Agentic AI-powered IDE that allows autonomous agents to plan, code, test, and deploy software across your terminal and browser. |
 
 ---
 
